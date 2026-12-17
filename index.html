@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Injung's Toolbox — free shopping calculators and a 1-minute shopping DNA test</title>
+<meta name="description" content="Two free browser-based tools: CartMath shopping calculators (size converter, stacked discount with sales tax, unit price) and the 2026 Shopping DNA Test. No sign-up, nothing you type leaves your device.">
+<link rel="canonical" href="https://injung2612-collab.github.io/">
+<meta name="theme-color" content="#0d6b5b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d6b5b'/%3E%3Cpath d='M8 11h3l2.6 9.6a1.6 1.6 0 0 0 1.55 1.2h6.2a1.6 1.6 0 0 0 1.55-1.2L25 14H13' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="google-adsense-account" content="ca-pub-2286913630720252">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Injung's Toolbox">
+<meta property="og:title" content="Injung's Toolbox — free shopping calculators and a 1-minute shopping DNA test">
+<meta property="og:description" content="Two free tools that run entirely in your browser. Shopping math for cross-border buys, and a short test that tells you what kind of deal hunter you are.">
+<meta property="og:url" content="https://injung2612-collab.github.io/">
+<meta property="og:image" content="https://injung2612-collab.github.io/cartmath/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2286913630720252" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Injung's Toolbox",
+  "url": "https://injung2612-collab.github.io/",
+  "description": "Free browser-based tools: CartMath shopping calculators and the 2026 Shopping DNA Test.",
+  "publisher": { "@type": "Organization", "name": "Injung's Toolbox", "email": "injung2612@gmail.com" }
+}
+</script>
+<style>
+  :root{
+    --ink:#12211d;
+    --muted:#5b6b66;
+    --line:#e2e8e5;
+    --bg:#fbfaf7;
+    --card:#ffffff;
+    --teal:#0d6b5b;
+    --teal-dark:#0a5347;
+    --coral:#ff6b57;
+    --radius:16px;
+    --wrap:1040px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto}
+  a{color:var(--teal-dark);text-decoration-thickness:1px;text-underline-offset:3px}
+  a:hover{color:var(--teal)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+
+  header.site{
+    border-bottom:1px solid var(--line);
+    background:rgba(251,250,247,.9);
+    backdrop-filter:saturate(160%) blur(6px);
+    position:sticky;top:0;z-index:10;
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+  .brand svg{display:block}
+  .brand span b{color:var(--teal)}
+  nav.top{display:flex;gap:22px;font-size:15px}
+  nav.top a{color:var(--muted);text-decoration:none}
+  nav.top a:hover{color:var(--teal-dark)}
+  @media (max-width:600px){nav.top{display:none}}
+
+  .hero{padding:72px 0 44px;border-bottom:1px solid var(--line)}
+  .eyebrow{
+    display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--teal);font-weight:700;margin:0 0 16px
+  }
+  h1{font-size:clamp(32px,5.2vw,48px);line-height:1.16;letter-spacing:-.025em;margin:0 0 18px;max-width:22ch}
+  .lede{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:60ch;margin:0}
+  .hero-points{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+  .hero-points li{
+    font-size:14px;color:var(--teal-dark);background:#e9f3ef;border:1px solid #d3e6df;
+    border-radius:999px;padding:6px 13px
+  }
+
+  section{padding:56px 0}
+  h2{font-size:clamp(23px,3.2vw,30px);letter-spacing:-.02em;margin:0 0 8px}
+  .section-note{color:var(--muted);margin:0 0 30px;max-width:62ch}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 26px 24px;display:flex;flex-direction:column;
+    box-shadow:0 1px 2px rgba(18,33,29,.04)
+  }
+  .card .tag{font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  .card .tag.cartmath{color:var(--teal)}
+  .card .tag.dna{color:#c8492f}
+  .card h3{font-size:22px;margin:0 0 6px;letter-spacing:-.02em}
+  .card h3 .ko{display:block;font-size:15px;color:var(--muted);font-weight:500;letter-spacing:0;margin-top:4px}
+  .card p{margin:0 0 14px;color:var(--muted);font-size:16px}
+  .card ul{margin:0 0 20px;padding-left:18px;color:var(--muted);font-size:15.5px}
+  .card ul li{margin:4px 0}
+  .card ul li b{color:var(--ink);font-weight:600}
+  .card .foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+  .btn{
+    display:inline-block;background:var(--teal);color:#fff;font-weight:700;font-size:15.5px;
+    padding:12px 20px;border-radius:11px;text-decoration:none;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:var(--teal-dark);color:#fff;transform:translateY(-1px)}
+  .btn.coral{background:var(--coral)}
+  .btn.coral:hover{background:#e9573f}
+  .meta{font-size:13.5px;color:var(--muted)}
+
+  .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;align-items:start}
+  .split p{margin:0 0 14px;color:var(--muted)}
+  .split h3{font-size:18px;margin:0 0 8px}
+
+  details{border-top:1px solid var(--line);padding:16px 0}
+  details:last-of-type{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:600;font-size:16.5px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+";color:var(--teal);font-weight:700;display:inline-block;width:1.2em}
+  details[open] summary::before{content:"–"}
+  details p{margin:10px 0 0 1.2em;color:var(--muted);font-size:15.5px}
+
+  footer.site{border-top:1px solid var(--line);padding:34px 0 46px;font-size:14.5px;color:var(--muted)}
+  .foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:18px}
+  .foot-links a{color:var(--muted);text-decoration:none}
+  .foot-links a:hover{color:var(--teal-dark)}
+  .fine{font-size:13px;margin-top:18px;max-width:70ch}
+</style>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="brand" href="/" aria-label="Injung's Toolbox — home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#0d6b5b"/>
+        <path d="M8 11h3l2.6 9.6a1.6 1.6 0 0 0 1.55 1.2h6.2a1.6 1.6 0 0 0 1.55-1.2L25 14H13" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="14.5" cy="24" r="1.3" fill="#fff"/>
+        <circle cx="21" cy="24" r="1.3" fill="#fff"/>
+      </svg>
+      <span>Injung's <b>Toolbox</b></span>
+    </a>
+    <nav class="top" aria-label="Main">
+      <a href="#tools">Tools</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="/cartmath/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Free web tools · No sign-up</p>
+      <h1>Small tools that do one job well.</h1>
+      <p class="lede">
+        Two browser-based tools for people who buy across borders: one does the shopping arithmetic
+        that shop pages leave out, the other is a one-minute test of how you actually shop.
+        Both are free, and everything you type stays on your device.
+      </p>
+      <ul class="hero-points">
+        <li>Runs in your browser</li>
+        <li>No account, no upload</li>
+        <li>Works on phone and desktop</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <h2>The tools</h2>
+      <p class="section-note">Pick one. Each opens on its own page and keeps working without any setup.</p>
+
+      <div class="cards">
+
+        <article class="card">
+          <p class="tag cartmath">English · 3 calculators</p>
+          <h3>CartMath<span class="ko">Shopping math, minus the guesswork</span></h3>
+          <p>
+            Whether an imported item is really a good buy usually hides behind three price displays.
+            CartMath lines them up: the size you actually wear, the price after every discount and tax,
+            and the price per ounce next to the bigger box.
+          </p>
+          <ul>
+            <li><b>Size converter</b> — shoes and clothing across US, UK, EU and Korean sizing, with foot length in cm and inches.</li>
+            <li><b>Discount &amp; sales tax</b> — an extra coupon stacked on a sale price, plus state and local tax and shipping.</li>
+            <li><b>Unit price</b> — per ounce, sheet, item, square foot or foot, bundle against bundle.</li>
+          </ul>
+          <div class="foot">
+            <a class="btn" href="/cartmath/">Open CartMath →</a>
+            <span class="meta">Free · nothing sent to a server</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <p class="tag dna">한국어 · 8문항 · 1분</p>
+          <h3>2026 내 쇼핑 DNA 테스트<span class="ko">나는 어떤 직구·핫딜 헌터일까?</span></h3>
+          <p>
+            세일 알림이 울리는 순간, 장바구니 앞에서, 마감 10분 전. 여덟 가지 선택으로
+            나의 쇼핑 DNA를 찾아요. 정답은 없고, 결과는 카드로 저장하거나 링크로 친구와 비교할 수 있어요.
+          </p>
+          <ul>
+            <li><b>8문항 · 1분</b> — 한 문항씩 가볍게 고르면 끝.</li>
+            <li><b>결과 카드 저장</b> — PNG로 저장해 스레드·인스타에 올리기.</li>
+            <li><b>친구와 비교</b> — 링크를 카톡·카페에 붙여 결과를 견주기.</li>
+          </ul>
+          <div class="foot">
+            <a class="btn coral" href="/shopping-dna-test/">테스트 시작하기 →</a>
+            <span class="meta">무료 · 설치 없음</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How these tools work</h2>
+      <p class="section-note">Short versions of the rules both pages follow.</p>
+      <div class="split">
+        <div>
+          <h3>Your numbers stay with you</h3>
+          <p>
+            Every calculation is done by JavaScript in your browser. Sizes, prices, measurements and
+            results are never sent to a server and are never saved — close the page and they are gone.
+            There is no login, so there is no profile of what you looked at.
+          </p>
+          <h3>Where the figures come from</h3>
+          <p>
+            Size charts are a cross-brand average compiled from charts published by large US, UK and EU
+            retailers and checked against Korean 5&nbsp;mm shoe sizing. Sales tax uses state statutory
+            rates, with county and city rates exposed as an editable add-on instead of being guessed.
+            Discounts are applied the way receipts are produced: each one on the balance the previous one left.
+          </p>
+        </div>
+        <div>
+          <h3>Free, and honest about it</h3>
+          <p>
+            The tools are paid for by display advertising and, on CartMath, by occasional labelled
+            affiliate links to cashback portals. A partner link never changes what you pay, and no brand
+            pays for a place in a size chart or a tax table.
+          </p>
+          <h3>Corrections</h3>
+          <p>
+            Each page carries the date it was last reviewed. If a size chart, a tax rule or a number is
+            wrong, write to <a href="mailto:injung2612@gmail.com">injung2612@gmail.com</a> and it is
+            usually fixed within a couple of days.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <p class="section-note">The ones that come up most often.</p>
+
+      <details>
+        <summary>Do I need an account or an app?</summary>
+        <p>No. Both tools are plain web pages. Open one, use it, close it. Nothing is installed and nothing is remembered.</p>
+      </details>
+
+      <details>
+        <summary>Is my data collected?</summary>
+        <p>What you type is not. The pages load advertising and privacy-respecting analytics, which is why there are ads at all; the detail — what those services see and how to turn it off — is in the <a href="/cartmath/privacy.html">privacy policy</a>.</p>
+      </details>
+
+      <details>
+        <summary>Are the calculators accurate enough to rely on?</summary>
+        <p>They are good for deciding between two options, and each page says where its numbers stop being reliable. A sales-tax total is only as exact as the local rate you enter, and a size chart cannot settle a half-size question for one specific shoe — check the brand's own chart for that.</p>
+      </details>
+
+      <details>
+        <summary>Can I share the test result or use the tools on my blog?</summary>
+        <p>Yes. The test result card is meant to be shared, and linking to any page here is fine. Please do not copy the pages wholesale.</p>
+      </details>
+
+      <details>
+        <summary>Something is broken or wrong. Where do I report it?</summary>
+        <p>Email <a href="mailto:injung2612@gmail.com">injung2612@gmail.com</a> with the page and what you expected. Corrections are welcome.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Injung's Toolbox</strong><br>
+        Free shopping tools for cross-border buys.
+      </div>
+      <div class="foot-links">
+        <a href="/cartmath/">CartMath</a>
+        <a href="/shopping-dna-test/">쇼핑 DNA 테스트</a>
+        <a href="/cartmath/about.html">About</a>
+        <a href="/cartmath/privacy.html">Privacy</a>
+        <a href="mailto:injung2612@gmail.com">Contact</a>
+      </div>
+    </div>
+    <p class="fine">
+      Some outbound links on CartMath are partner links and may earn a commission — see the
+      <a href="/cartmath/privacy.html#affiliate">affiliate disclosure</a>. No brand pays for a place in a size chart or a tax table.
+      © 2026 Injung's Toolbox.
+    </p>
+  </div>
+</footer>
+</body>
+</html>
