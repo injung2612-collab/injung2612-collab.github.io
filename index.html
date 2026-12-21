@@ -132,6 +132,13 @@
   .foot-links a{color:var(--muted);text-decoration:none}
   .foot-links a:hover{color:var(--teal-dark)}
   .fine{font-size:13px;margin-top:18px;max-width:70ch}
+
+  .guide-site{font-size:15px;letter-spacing:.01em;color:var(--muted);margin:28px 0 10px;font-weight:700}
+  .guide-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .guide-list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+  .guide-list a:hover{border-color:var(--teal);box-shadow:0 4px 14px rgba(13,107,91,.08)}
+  .guide-list strong{display:block;font-size:16px;margin-bottom:4px;line-height:1.4}
+  .guide-list span{display:block;font-size:14px;color:var(--muted);line-height:1.55}
 </style>
 </head>
 <body>
@@ -150,6 +157,7 @@
     </a>
     <nav class="top" aria-label="Main">
       <a href="#tools">Tools</a>
+      <a href="#guides">Guides</a>
       <a href="#how">How it works</a>
       <a href="#faq">FAQ</a>
       <a href="/cartmath/about.html">About</a>
@@ -184,7 +192,7 @@
       <div class="cards">
 
         <article class="card">
-          <p class="tag cartmath">English · 3 calculators</p>
+          <p class="tag cartmath">English · 5 calculators</p>
           <h3>CartMath<span class="ko">Shopping math, minus the guesswork</span></h3>
           <p>
             Whether an imported item is really a good buy usually hides behind three price displays.
@@ -194,6 +202,8 @@
           <ul>
             <li><b>Size converter</b> — shoes and clothing across US, UK, EU and Korean sizing, with foot length in cm and inches.</li>
             <li><b>Discount &amp; sales tax</b> — an extra coupon stacked on a sale price, plus state and local tax and shipping.</li>
+            <li><b>BOGO &amp; multi-buy</b> — what “buy 1 get 1 free”, “BOGO 50% off” and “3 for $30” really work out to per item.</li>
+            <li><b>Import duty &amp; shipping weight</b> — US customs duty, landed cost and dimensional (billable) weight.</li>
             <li><b>Unit price</b> — per ounce, sheet, item, square foot or foot, bundle against bundle.</li>
           </ul>
           <div class="foot">
@@ -220,6 +230,49 @@
           </div>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <h2>Guides</h2>
+      <p class="section-note">Longer articles that explain the rules behind the tools — written in the language of each site: English for CartMath, 한국어 for the shopping DNA test.</p>
+
+      <h3 class="guide-site">CartMath guides · English</h3>
+      <div class="guide-list">
+        <a href="/cartmath/guide-stack-bogo-and-percentage-discounts.html">
+          <strong>How to stack a BOGO offer and a percentage discount</strong>
+          <span>Order of operations when a BOGO meets a percent-off code, a dollar-off coupon and sales tax — with a real cart worked line by line.</span>
+        </a>
+        <a href="/cartmath/guide-us-sales-tax-for-online-shoppers.html">
+          <strong>US sales tax basics for online shoppers</strong>
+          <span>Why the same order costs different amounts in different states: state rates, local add-ons, marketplace collection, and what lowers the tax.</span>
+        </a>
+        <a href="/cartmath/guide-us-import-duty-and-shipping-weight.html">
+          <strong>How to estimate US import duty and shipping weight</strong>
+          <span>Customs value, HTS duty rates, the suspended $800 de minimis rule, the MPF fee — and dimensional (billable) weight explained with examples.</span>
+        </a>
+        <a href="/cartmath/guide-clothing-size-conversion-us-uk-eu-kr.html">
+          <strong>Clothing size conversion: US, UK, EU and KR</strong>
+          <span>Women’s, men’s and kids’ size tables in inches and centimetres, plus how to measure bust, waist and hips before ordering online.</span>
+        </a>
+      </div>
+
+      <h3 class="guide-site">쇼핑 DNA 테스트 가이드 · 한국어</h3>
+      <div class="guide-list">
+        <a href="/shopping-dna-test/types.html">
+          <strong>8가지 쇼핑 DNA 유형 총정리</strong>
+          <span>최저가 스나이퍼부터 무지출 수도승까지, 8가지 유형의 성향·강점·주의할 점·궁합을 한 페이지에 정리했습니다.</span>
+        </a>
+        <a href="/shopping-dna-test/guide-budget.html">
+          <strong>내 쇼핑 성향이 예산에 말해 주는 것</strong>
+          <span>유형별로 돈이 새는 지점과, 지난 3개월 평균에서 출발해 지키는 4주 룰을 정리했습니다.</span>
+        </a>
+        <a href="/shopping-dna-test/guide-result-card.html">
+          <strong>결과 카드 읽는 법과 친구에게 공유하는 방법</strong>
+          <span>지수 3개 읽기, 결과 카드 PNG 저장, 링크·공유 문구로 친구에게 보내는 방법입니다.</span>
+        </a>
       </div>
     </div>
   </section>
@@ -306,6 +359,7 @@
       <div class="foot-links">
         <a href="/cartmath/">CartMath</a>
         <a href="/shopping-dna-test/">쇼핑 DNA 테스트</a>
+        <a href="#guides">Guides</a>
         <a href="/cartmath/about.html">About</a>
         <a href="/cartmath/privacy.html">Privacy</a>
         <a href="mailto:injung2612@gmail.com">Contact</a>
